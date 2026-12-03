@@ -1,6 +1,6 @@
-# GenreML · Análisis exploratorio
+# GenreML - Análisis exploratorio
 
-**Entrega 2 del Proyecto Integrador de Ciencia de Datos · UTN Facultad Regional Mendoza · 2026**
+**Entrega 2 del Proyecto Integrador de Ciencia de Datos - UTN Facultad Regional Mendoza - 2026**
 
 ¿Se puede predecir el género musical de una canción usando sus características de audio? En esta etapa exploramos el dataset de GenreML para entender qué señales aporta cada descriptor y decidir cuáles evaluar en un futuro modelo de clasificación.
 
