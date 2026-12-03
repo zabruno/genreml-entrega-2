@@ -1,0 +1,7 @@
+docs/
+.env
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+/genreML_tracks_latest.csv
+/genreML_tracks_latest.csv.tmp
